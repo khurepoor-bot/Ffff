@@ -1,0 +1,38 @@
+local Window = Rayfield:CreateWindow({
+    Name = "My UI",
+    LoadingTitle = "Loading...",
+    LoadingSubtitle = "by Me",
+
+    Theme = {
+        TextColor = Color3.fromRGB(255, 255, 255),
+        Background = Color3.fromRGB(35, 0, 0),
+        Topbar = Color3.fromRGB(80, 0, 0),
+        Shadow = Color3.fromRGB(20, 0, 0),
+
+        NotificationBackground = Color3.fromRGB(50, 0, 0),
+        NotificationActionsBackground = Color3.fromRGB(90, 0, 0),
+
+        TabBackground = Color3.fromRGB(60, 0, 0),
+        TabStroke = Color3.fromRGB(120, 0, 0),
+        TabBackgroundSelected = Color3.fromRGB(180, 0, 0),
+        TabTextColor = Color3.fromRGB(255, 255, 255),
+
+        ElementBackground = Color3.fromRGB(70, 0, 0),
+        ElementBackgroundHover = Color3.fromRGB(100, 0, 0),
+        SecondaryElementBackground = Color3.fromRGB(90, 0, 0),
+        ElementStroke = Color3.fromRGB(150, 0, 0),
+        SecondaryElementStroke = Color3.fromRGB(180, 0, 0),
+
+        SliderBackground = Color3.fromRGB(120, 0, 0),
+        SliderProgress = Color3.fromRGB(255, 0, 0),
+        SliderStroke = Color3.fromRGB(255, 80, 80),
+
+        ToggleBackground = Color3.fromRGB(80, 0, 0),
+        ToggleEnabled = Color3.fromRGB(255, 0, 0),
+        ToggleDisabled = Color3.fromRGB(60, 0, 0),
+        ToggleEnabledStroke = Color3.fromRGB(255, 100, 100),
+        ToggleDisabledStroke = Color3.fromRGB(100, 0, 0),
+        ToggleEnabledOuterStroke = Color3.fromRGB(255, 150, 150),
+        ToggleDisabledOuterStroke = Color3.fromRGB(120, 0, 0),
+    }
+})
